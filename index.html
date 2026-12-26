@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mutual fund rules assistant</title>
+<meta name="description" content="Ask a question about India's mutual fund rules and get an answer with the SEBI clause and page it came from.">
+<link rel="stylesheet" href="style.css">
+<script src="threads.js"></script>
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Mutual fund rules assistant</h1>
+    <p>Ask about India's mutual fund rules in everyday words. Each answer names the SEBI clause and page it came from, and says so when the rules hold no answer.</p>
+  </header>
+
+  <section aria-labelledby="ask-title">
+    <h2 id="ask-title" class="hidden">Ask a question</h2>
+    <form id="form">
+      <label for="question">Your question</label>
+      <div class="row">
+        <input id="question" maxlength="300" autocomplete="off" placeholder="How soon must I be paid after I redeem?">
+        <button>Find the rules</button>
+      </div>
+      <p class="note" id="size-note">Your first question downloads a 330 MB search model, which your browser then keeps. Your question stays on your device.</p>
+    </form>
+    <div id="examples">
+      <p>Or open a question from the test, with the answer saved at the time:</p>
+      <ul id="example-list"></ul>
+    </div>
+    <div id="status" role="status" hidden><span id="status-text"></span><progress id="progress" max="100" hidden></progress></div>
+    <article id="result" hidden>
+      <h3 id="asked"></h3>
+      <div id="answer-area">
+        <p id="answer"></p>
+        <p id="verdict"></p>
+        <button id="write" hidden>Write an answer from these clauses</button>
+        <p class="note" id="write-note" hidden></p>
+      </div>
+      <h4>Clauses found</h4>
+      <ol id="sources"></ol>
+    </article>
+  </section>
+
+  <section aria-labelledby="scores-title">
+    <h2 id="scores-title">How often is it right?</h2>
+    <div id="scores"></div>
+  </section>
+
+  <section aria-labelledby="how-title">
+    <h2 id="how-title">How it works</h2>
+    <ol class="steps">
+      <li><strong>Split by clause.</strong> The SEBI Master Circular (20 March 2026) and the Mutual Funds Regulations, 2026 (amended to 10 October 2026) are cut at their own clause numbers, so each piece can be looked up.</li>
+      <li><strong>Search by meaning.</strong> An embedding model turns every clause and your question into vectors. The five nearest clauses are kept.</li>
+      <li><strong>Answer from those clauses only.</strong> A small language model writes the answer and must cite them, or say it found nothing.</li>
+      <li><strong>Check the answer.</strong> Plain code confirms that each citation exists and that every number in the answer appears in the cited text.</li>
+    </ol>
+    <p>Not included: the forms and annexures of the Master Circular, and circulars SEBI issued after it. This is a portfolio project. It is not legal or investment advice and has no connection with SEBI.</p>
+  </section>
+</main>
+</body>
+</html>
