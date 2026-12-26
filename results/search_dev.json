@@ -1,0 +1,474 @@
+{
+ "summary": {
+  "keyword": {
+   "questions": 30,
+   "right_clause_first": 0.3,
+   "right_clause_in_top_5": 0.567,
+   "mean_reciprocal_rank": 0.407
+  },
+  "semantic": {
+   "questions": 30,
+   "right_clause_first": 0.633,
+   "right_clause_in_top_5": 0.933,
+   "mean_reciprocal_rank": 0.765
+  },
+  "hybrid": {
+   "questions": 30,
+   "right_clause_first": 0.533,
+   "right_clause_in_top_5": 0.767,
+   "mean_reciprocal_rank": 0.635
+  }
+ },
+ "rows": [
+  {
+   "id": "q01",
+   "method": "keyword",
+   "rank": null
+  },
+  {
+   "id": "q02",
+   "method": "keyword",
+   "rank": 2
+  },
+  {
+   "id": "q03",
+   "method": "keyword",
+   "rank": 1
+  },
+  {
+   "id": "q04",
+   "method": "keyword",
+   "rank": 1
+  },
+  {
+   "id": "q05",
+   "method": "keyword",
+   "rank": 1
+  },
+  {
+   "id": "q06",
+   "method": "keyword",
+   "rank": null
+  },
+  {
+   "id": "q07",
+   "method": "keyword",
+   "rank": 2
+  },
+  {
+   "id": "q08",
+   "method": "keyword",
+   "rank": 6
+  },
+  {
+   "id": "q09",
+   "method": "keyword",
+   "rank": 1
+  },
+  {
+   "id": "q10",
+   "method": "keyword",
+   "rank": 1
+  },
+  {
+   "id": "q14",
+   "method": "keyword",
+   "rank": null
+  },
+  {
+   "id": "q15",
+   "method": "keyword",
+   "rank": 2
+  },
+  {
+   "id": "q16",
+   "method": "keyword",
+   "rank": 5
+  },
+  {
+   "id": "q17",
+   "method": "keyword",
+   "rank": null
+  },
+  {
+   "id": "q18",
+   "method": "keyword",
+   "rank": 1
+  },
+  {
+   "id": "q19",
+   "method": "keyword",
+   "rank": null
+  },
+  {
+   "id": "q20",
+   "method": "keyword",
+   "rank": null
+  },
+  {
+   "id": "q21",
+   "method": "keyword",
+   "rank": 7
+  },
+  {
+   "id": "q22",
+   "method": "keyword",
+   "rank": 1
+  },
+  {
+   "id": "q23",
+   "method": "keyword",
+   "rank": 1
+  },
+  {
+   "id": "q24",
+   "method": "keyword",
+   "rank": 5
+  },
+  {
+   "id": "q25",
+   "method": "keyword",
+   "rank": 1
+  },
+  {
+   "id": "q26",
+   "method": "keyword",
+   "rank": 9
+  },
+  {
+   "id": "q27",
+   "method": "keyword",
+   "rank": null
+  },
+  {
+   "id": "q28",
+   "method": "keyword",
+   "rank": null
+  },
+  {
+   "id": "q29",
+   "method": "keyword",
+   "rank": 10
+  },
+  {
+   "id": "q30",
+   "method": "keyword",
+   "rank": 4
+  },
+  {
+   "id": "q31",
+   "method": "keyword",
+   "rank": 5
+  },
+  {
+   "id": "q32",
+   "method": "keyword",
+   "rank": null
+  },
+  {
+   "id": "q33",
+   "method": "keyword",
+   "rank": 3
+  },
+  {
+   "id": "q01",
+   "method": "semantic",
+   "rank": 2
+  },
+  {
+   "id": "q02",
+   "method": "semantic",
+   "rank": 1
+  },
+  {
+   "id": "q03",
+   "method": "semantic",
+   "rank": 1
+  },
+  {
+   "id": "q04",
+   "method": "semantic",
+   "rank": 1
+  },
+  {
+   "id": "q05",
+   "method": "semantic",
+   "rank": 1
+  },
+  {
+   "id": "q06",
+   "method": "semantic",
+   "rank": 1
+  },
+  {
+   "id": "q07",
+   "method": "semantic",
+   "rank": 1
+  },
+  {
+   "id": "q08",
+   "method": "semantic",
+   "rank": 2
+  },
+  {
+   "id": "q09",
+   "method": "semantic",
+   "rank": 2
+  },
+  {
+   "id": "q10",
+   "method": "semantic",
+   "rank": 1
+  },
+  {
+   "id": "q14",
+   "method": "semantic",
+   "rank": null
+  },
+  {
+   "id": "q15",
+   "method": "semantic",
+   "rank": 2
+  },
+  {
+   "id": "q16",
+   "method": "semantic",
+   "rank": 5
+  },
+  {
+   "id": "q17",
+   "method": "semantic",
+   "rank": 1
+  },
+  {
+   "id": "q18",
+   "method": "semantic",
+   "rank": 2
+  },
+  {
+   "id": "q19",
+   "method": "semantic",
+   "rank": 2
+  },
+  {
+   "id": "q20",
+   "method": "semantic",
+   "rank": 4
+  },
+  {
+   "id": "q21",
+   "method": "semantic",
+   "rank": 1
+  },
+  {
+   "id": "q22",
+   "method": "semantic",
+   "rank": 1
+  },
+  {
+   "id": "q23",
+   "method": "semantic",
+   "rank": 1
+  },
+  {
+   "id": "q24",
+   "method": "semantic",
+   "rank": 1
+  },
+  {
+   "id": "q25",
+   "method": "semantic",
+   "rank": 1
+  },
+  {
+   "id": "q26",
+   "method": "semantic",
+   "rank": null
+  },
+  {
+   "id": "q27",
+   "method": "semantic",
+   "rank": 1
+  },
+  {
+   "id": "q28",
+   "method": "semantic",
+   "rank": 1
+  },
+  {
+   "id": "q29",
+   "method": "semantic",
+   "rank": 1
+  },
+  {
+   "id": "q30",
+   "method": "semantic",
+   "rank": 1
+  },
+  {
+   "id": "q31",
+   "method": "semantic",
+   "rank": 1
+  },
+  {
+   "id": "q32",
+   "method": "semantic",
+   "rank": 2
+  },
+  {
+   "id": "q33",
+   "method": "semantic",
+   "rank": 1
+  },
+  {
+   "id": "q01",
+   "method": "hybrid",
+   "rank": 9
+  },
+  {
+   "id": "q02",
+   "method": "hybrid",
+   "rank": 1
+  },
+  {
+   "id": "q03",
+   "method": "hybrid",
+   "rank": 1
+  },
+  {
+   "id": "q04",
+   "method": "hybrid",
+   "rank": 1
+  },
+  {
+   "id": "q05",
+   "method": "hybrid",
+   "rank": 1
+  },
+  {
+   "id": "q06",
+   "method": "hybrid",
+   "rank": 10
+  },
+  {
+   "id": "q07",
+   "method": "hybrid",
+   "rank": 1
+  },
+  {
+   "id": "q08",
+   "method": "hybrid",
+   "rank": 1
+  },
+  {
+   "id": "q09",
+   "method": "hybrid",
+   "rank": 1
+  },
+  {
+   "id": "q10",
+   "method": "hybrid",
+   "rank": 1
+  },
+  {
+   "id": "q14",
+   "method": "hybrid",
+   "rank": 8
+  },
+  {
+   "id": "q15",
+   "method": "hybrid",
+   "rank": 1
+  },
+  {
+   "id": "q16",
+   "method": "hybrid",
+   "rank": 4
+  },
+  {
+   "id": "q17",
+   "method": "hybrid",
+   "rank": 2
+  },
+  {
+   "id": "q18",
+   "method": "hybrid",
+   "rank": 1
+  },
+  {
+   "id": "q19",
+   "method": "hybrid",
+   "rank": 6
+  },
+  {
+   "id": "q20",
+   "method": "hybrid",
+   "rank": 3
+  },
+  {
+   "id": "q21",
+   "method": "hybrid",
+   "rank": 1
+  },
+  {
+   "id": "q22",
+   "method": "hybrid",
+   "rank": 1
+  },
+  {
+   "id": "q23",
+   "method": "hybrid",
+   "rank": 1
+  },
+  {
+   "id": "q24",
+   "method": "hybrid",
+   "rank": 2
+  },
+  {
+   "id": "q25",
+   "method": "hybrid",
+   "rank": 1
+  },
+  {
+   "id": "q26",
+   "method": "hybrid",
+   "rank": null
+  },
+  {
+   "id": "q27",
+   "method": "hybrid",
+   "rank": 5
+  },
+  {
+   "id": "q28",
+   "method": "hybrid",
+   "rank": null
+  },
+  {
+   "id": "q29",
+   "method": "hybrid",
+   "rank": 4
+  },
+  {
+   "id": "q30",
+   "method": "hybrid",
+   "rank": 1
+  },
+  {
+   "id": "q31",
+   "method": "hybrid",
+   "rank": 2
+  },
+  {
+   "id": "q32",
+   "method": "hybrid",
+   "rank": null
+  },
+  {
+   "id": "q33",
+   "method": "hybrid",
+   "rank": 1
+  }
+ ]
+}

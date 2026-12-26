@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.gguf
+results/*.0.jsonl
+data/pdf/

@@ -1,0 +1,1187 @@
+{
+ "summary": {
+  "answerable_questions": 43,
+  "facts_right": 0.953,
+  "facts_right_and_right_clause_cited": 0.907,
+  "refused_although_answerable": 0.0,
+  "outside_questions": 10,
+  "outside_questions_refused": 0.9,
+  "answers_with_a_number_not_in_the_cited_text": 0.094
+ },
+ "rows": [
+  {
+   "id": "q42",
+   "kind": "answerable",
+   "question": "My fund invests almost entirely in overseas shares. How soon must it pay out when I redeem?",
+   "answer": "If your fund invests at least 80% of its total assets in permissible overseas investments, the transfer of redemption proceeds must be made within 5 working days from the date of redemption. [1]",
+   "sources": [
+    "master:15.3.2",
+    "master:13.11.1#1",
+    "master:13.11.6#1",
+    "master:13.11.1#2",
+    "master:13.11.9#3"
+   ],
+   "cited": [
+    "master:15.3.2"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": true,
+   "cites_right_clause": true
+  },
+  {
+   "id": "q43",
+   "kind": "answerable",
+   "question": "Who bears the cost of the interest paid to investors for late payouts?",
+   "answer": "According to the SEBI Master Circular, the Asset Management Companies (AMCs) bear the cost of interest paid to unitholders for delays in the transfer of redemption or repurchase proceeds, as well as for delays in the dispatch of Income Distribution cum Capital Withdrawal payments [1]. Additionally, AMCs may be liable for further action by the Board if they fail to comply with the specified timelines [3].",
+   "sources": [
+    "master:15.4.1",
+    "master:15.4.2",
+    "master:15.4",
+    "regs:46#1",
+    "master:15.1.4"
+   ],
+   "cited": [
+    "master:15.4.1",
+    "master:15.4"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": true,
+   "cites_right_clause": true
+  },
+  {
+   "id": "q44",
+   "kind": "answerable",
+   "question": "Whose bank account can pay for an investment made in a child's name?",
+   "answer": "Investments made in a child's name can be paid for using the bank account of the minor, the parent, or the legal guardian, or from a joint account of the minor with the parent or guardian [1]. After completing all KYC formalities, all redemption proceeds shall be credited only in the verified bank account of the minor [2].",
+   "sources": [
+    "master:15.13.1",
+    "master:15.13.2",
+    "master:15.13.3",
+    "master:15.13",
+    "master:17.4.4"
+   ],
+   "cited": [
+    "master:15.13.1",
+    "master:15.13.2"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": true,
+   "cites_right_clause": true
+  },
+  {
+   "id": "q45",
+   "kind": "answerable",
+   "question": "Where can I look for old mutual fund investments I have lost track of?",
+   "answer": "You can look for old mutual fund investments you have lost track of by using the MITRA platform, which provides a searchable database of inactive and unclaimed folios at an industry level. [4]\nYou can also check the website of the AMC or Mutual Fund where you hold your investments to find a list of investors with unclaimed amounts. [2]",
+   "sources": [
+    "master:15.6",
+    "master:15.5.7",
+    "master:15.6.2",
+    "master:15.6.1",
+    "master:6.14.4"
+   ],
+   "cited": [
+    "master:15.6.1",
+    "master:15.5.7"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": true,
+   "cites_right_clause": true
+  },
+  {
+   "id": "q46",
+   "kind": "answerable",
+   "question": "Which two registrars host the MITRA platform?",
+   "answer": "The MITRA platform is hosted jointly by the two Qualified RTAs, viz. Computer Age Management Services Limited (CAMS) and KFIN Technologies Limited. [1]",
+   "sources": [
+    "master:15.6.3",
+    "master:15.6.1",
+    "master:15.6.4",
+    "master:15.6",
+    "master:17.5.7"
+   ],
+   "cited": [
+    "master:15.6.3"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": true,
+   "cites_right_clause": true
+  },
+  {
+   "id": "q47",
+   "kind": "answerable",
+   "question": "How soon must I receive confirmation of the units allotted to me after I apply?",
+   "answer": "AMCs must send confirmation specifying the number of units allotted to you within 5 working days from the date of closure of the initial subscription list or from the date of receipt of your request. [1]",
+   "sources": [
+    "master:15.7.1",
+    "master:15.1.2",
+    "master:15.1.1",
+    "master:3.1.3",
+    "regs:32"
+   ],
+   "cited": [
+    "master:15.7.1"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": true,
+   "cites_right_clause": true
+  },
+  {
+   "id": "q48",
+   "kind": "answerable",
+   "question": "What is the cap on the management fee for looking after unclaimed redemption money parked in money market instruments?",
+   "answer": "The investment management and advisory fee charged by the AMC for managing unclaimed amounts in Call Money Market or Money Market instruments shall not exceed 50 basis points [1].",
+   "sources": [
+    "master:15.5.3",
+    "regs:46#1",
+    "master:5.3.1#2",
+    "master:15.5.4",
+    "regs:44"
+   ],
+   "cited": [
+    "master:15.5.3"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": true,
+   "cites_right_clause": true
+  },
+  {
+   "id": "q49",
+   "kind": "answerable",
+   "question": "Does an investor pay an exit load in the special plan that holds unclaimed amounts?",
+   "answer": "The exit load in the special plan that holds unclaimed amounts is capped as per the BER of the direct plan of such scheme or at 50 basis points, whichever is lower. [2]",
+   "sources": [
+    "master:11.7.3",
+    "master:15.5.2",
+    "master:15.5.5",
+    "master:15.5.1",
+    "master:15.8.1"
+   ],
+   "cited": [
+    "master:15.5.2"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": false,
+   "cites_right_clause": true
+  },
+  {
+   "id": "q50",
+   "kind": "answerable",
+   "question": "Up to what time can I redeem an equity fund and still get the same day's NAV?",
+   "answer": "According to the rules, investors can redeem units of equity funds up to 3:00 p.m. on the business day, and the applicable closing NAV is the one from the application day [3].",
+   "sources": [
+    "master:4.5.3",
+    "master:9.4.3#1",
+    "master:9.4.3#2",
+    "master:15.11.1#1",
+    "master:9.3.4"
+   ],
+   "cited": [
+    "master:9.4.3#2"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": true,
+   "cites_right_clause": true
+  },
+  {
+   "id": "q51",
+   "kind": "answerable",
+   "question": "By what time must I apply to buy a liquid fund to get the previous day's NAV?",
+   "answer": "You must apply by 1:30 p.m. on the business day to purchase units of liquid and overnight fund schemes and receive the NAV of the day immediately preceding the day of receipt of application [1].",
+   "sources": [
+    "master:9.4.3#1",
+    "master:9.4.3#2",
+    "master:9.4.4",
+    "master:9.3.1",
+    "master:9.3.4"
+   ],
+   "cited": [
+    "master:9.4.3#1"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": true,
+   "cites_right_clause": true
+  },
+  {
+   "id": "q52",
+   "kind": "answerable",
+   "question": "What is the maximum number of stocks a focused fund may hold?",
+   "answer": "A focused fund may hold a maximum of 30 stocks, as stated in the source [1].",
+   "sources": [
+    "master:3.8.1#2",
+    "master:4.3.1",
+    "master:13.1#6",
+    "master:20.3.2",
+    "master:21.3.1#1"
+   ],
+   "cited": [
+    "master:3.8.1#2"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": true,
+   "cites_right_clause": true
+  },
+  {
+   "id": "q53",
+   "kind": "answerable",
+   "question": "How much of its money must a small cap fund put into small cap companies?",
+   "answer": "A small cap fund must invest a minimum of 65% of its total assets in equity and equity related instruments of small cap companies. [3]",
+   "sources": [
+    "master:3.9.1",
+    "master:7.13.1",
+    "master:3.8.1#1",
+    "master:3.8.1#2",
+    "master:3.8.1#3"
+   ],
+   "cited": [
+    "master:3.8.1#1"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": true,
+   "cites_right_clause": true
+  },
+  {
+   "id": "q54",
+   "kind": "answerable",
+   "question": "What split between shares and debt does a conservative hybrid fund follow?",
+   "answer": "A Conservative Hybrid Fund invests between 10% and 25% of total assets in equity and equity related instruments, while the remaining 75% to 90% is invested in debt instruments. [1]",
+   "sources": [
+    "master:3.8.3#1",
+    "master:3.8.3#2",
+    "master:4.5.8#1",
+    "master:3.8.3#3",
+    "master:3.7.1"
+   ],
+   "cited": [
+    "master:3.8.3#1"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": true,
+   "cites_right_clause": true
+  },
+  {
+   "id": "q55",
+   "kind": "answerable",
+   "question": "What is the longest maturity a liquid fund can buy?",
+   "answer": "Liquid funds can invest in debt and money market securities with a maturity of up to 91 days only [1].",
+   "sources": [
+    "master:13.2.1",
+    "master:13.2.2",
+    "master:14.2.3",
+    "master:5.7.1",
+    "master:5.6.1"
+   ],
+   "cited": [
+    "master:13.2.1"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": true,
+   "cites_right_clause": true
+  },
+  {
+   "id": "q56",
+   "kind": "answerable",
+   "question": "What credit rating do the bonds in a corporate bond fund need?",
+   "answer": "Corporate bond funds must predominantly invest in AA+ and above rated corporate bonds, with a minimum investment of 80% of total assets [2].",
+   "sources": [
+    "master:4.4.5#1",
+    "master:3.8.2#3",
+    "master:13.8.4",
+    "master:13.9.4",
+    "master:18.2.2#3"
+   ],
+   "cited": [
+    "master:3.8.2#3"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": true,
+   "cites_right_clause": true
+  },
+  {
+   "id": "q57",
+   "kind": "answerable",
+   "question": "Can a fund house run both a value fund and a contra fund?",
+   "answer": "Yes, a fund house can run both a Value Fund and a Contra Fund, provided that the portfolio overlap between the two schemes does not exceed 50%. [1]",
+   "sources": [
+    "master:3.8.1#4",
+    "master:3.8.1#2",
+    "master:3.8.3#1",
+    "master:4.5.8#1",
+    "master:3.10.1"
+   ],
+   "cited": [
+    "master:3.8.1#4"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": true,
+   "cites_right_clause": true
+  },
+  {
+   "id": "q58",
+   "kind": "answerable",
+   "question": "How often does AMFI refresh the list of large, mid and small cap stocks?",
+   "answer": "AMFI updates the list of stocks every six months based on data available at the end of June and December. [1]",
+   "sources": [
+    "master:3.9.2",
+    "master:3.9.4",
+    "master:3.9.3",
+    "master:6.6.2",
+    "master:6.1.1"
+   ],
+   "cited": [
+    "master:3.9.2"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": true,
+   "cites_right_clause": true
+  },
+  {
+   "id": "q59",
+   "kind": "answerable",
+   "question": "If market moves push a scheme outside its stated allocation, how long does it have to fix the portfolio?",
+   "answer": "If a scheme's portfolio deviates from its mandated asset allocation, the AMC must rebalance the portfolio within thirty (30) business days. If this is not achieved within the mandated period, the Investment Committee can extend the timeline up to sixty (60) business days [2]. If the portfolio is not rebalanced within these extended timelines, the AMC is not permitted to launch new schemes until rebalancing is completed [3].",
+   "sources": [
+    "master:3.11.1",
+    "master:3.11.2",
+    "master:3.11.3",
+    "master:3.11.4#1",
+    "master:3.11.4#2"
+   ],
+   "cited": [
+    "master:3.11.2",
+    "master:3.11.3"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [
+    "30"
+   ],
+   "facts_right": true,
+   "cites_right_clause": true
+  },
+  {
+   "id": "q60",
+   "kind": "answerable",
+   "question": "What happens to a fund house that does not rebalance a scheme even after the extended time?",
+   "answer": "If a fund house fails to rebalance a scheme within the extended timelines, it will not be permitted to launch any new scheme until the portfolio is rebalanced, and it will not levy an exit load on investors exiting such scheme(s) [3].",
+   "sources": [
+    "master:3.11.2",
+    "master:3.11.1",
+    "master:3.11.3",
+    "master:4.5.5",
+    "master:3.9.3"
+   ],
+   "cited": [
+    "master:3.11.3"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": true,
+   "cites_right_clause": true
+  },
+  {
+   "id": "q61",
+   "kind": "answerable",
+   "question": "What minimum part of an open-ended debt scheme must sit in liquid assets?",
+   "answer": "All open-ended debt schemes must hold at least 10% of their net assets in liquid assets. [1]",
+   "sources": [
+    "master:5.7.1",
+    "master:5.7.2",
+    "master:5.7.3",
+    "master:5.7.4",
+    "master:7.20.2"
+   ],
+   "cited": [
+    "master:5.7.1"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": true,
+   "cites_right_clause": true
+  },
+  {
+   "id": "q62",
+   "kind": "answerable",
+   "question": "When a bond in my fund is downgraded and set aside separately, can I redeem from that separate portfolio?",
+   "answer": "No, investors cannot redeem from the segregated portfolio once it is created, as no redemption is allowed in such a portfolio. [4]",
+   "sources": [
+    "master:5.5.3#1",
+    "master:5.5.2#1",
+    "master:5.5.5",
+    "master:5.5.4#2",
+    "master:5.5.2#2"
+   ],
+   "cited": [
+    "master:5.5.4#2"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": true,
+   "cites_right_clause": true
+  },
+  {
+   "id": "q63",
+   "kind": "answerable",
+   "question": "How quickly must units of a segregated portfolio be listed on an exchange?",
+   "answer": "Units of the segregated portfolio must be listed on the recognized stock exchange within 10 business days of its creation. [1]",
+   "sources": [
+    "master:5.5.4#2",
+    "master:5.5.6#1",
+    "master:5.5.4#1",
+    "master:5.5.6#2",
+    "master:5.5.3#1"
+   ],
+   "cited": [
+    "master:5.5.4#2"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": true,
+   "cites_right_clause": true
+  },
+  {
+   "id": "q64",
+   "kind": "answerable",
+   "question": "How many levels of risk does the risk-o-meter show?",
+   "answer": "The risk-o-meter displays six levels of risk for mutual funds, ranging from Low risk (Irish Green) to Very High risk (Red). [4]",
+   "sources": [
+    "master:6.16.1#2",
+    "master:21.12.2",
+    "master:6.16.2",
+    "master:6.16.1#1",
+    "master:6.18.6"
+   ],
+   "cited": [
+    "master:6.16.1#1"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": true,
+   "cites_right_clause": true
+  },
+  {
+   "id": "q65",
+   "kind": "answerable",
+   "question": "By when must a fund publish its month-end portfolio?",
+   "answer": "Mutual Funds must disclose their portfolio on a monthly basis within 10 calendar days of every month. [1]\nEquity passive schemes must disclose their portfolio within 10 calendar days from the close of each quarter. [5]",
+   "sources": [
+    "master:6.1.1",
+    "master:21.13.1",
+    "regs:70#2",
+    "master:6.16.1#3",
+    "master:20.5.4"
+   ],
+   "cited": [
+    "master:6.1.1",
+    "master:20.5.4"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": true,
+   "cites_right_clause": true
+  },
+  {
+   "id": "q66",
+   "kind": "answerable",
+   "question": "Which past periods must a performance advertisement cover?",
+   "answer": "Performance advertisements must cover the past 1 year, 3 years, 5 years, and since inception periods, as well as point-to-point returns on a standard investment of Rs. 10,000/- [1]. For schemes existing for less than six months, past performance shall not be provided [2].",
+   "sources": [
+    "master:14.2.1",
+    "master:14.2.2",
+    "master:14.3.2",
+    "master:14.2.3",
+    "master:14.2.6#1"
+   ],
+   "cited": [
+    "master:14.2.1",
+    "master:14.2.2"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": true,
+   "cites_right_clause": true
+  },
+  {
+   "id": "q67",
+   "kind": "answerable",
+   "question": "Can a scheme that is four months old advertise its past performance?",
+   "answer": "No, a scheme that is four months old cannot advertise its past performance because it has not yet exceeded the six-month threshold required to disclose simple annualized growth rates since inception [1].",
+   "sources": [
+    "master:14.2.2",
+    "master:14.3.2",
+    "master:14.2.1",
+    "master:6.9.1#1",
+    "master:14.2.3"
+   ],
+   "cited": [
+    "master:14.2.2"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [
+    "4"
+   ],
+   "facts_right": true,
+   "cites_right_clause": true
+  },
+  {
+   "id": "q68",
+   "kind": "answerable",
+   "question": "What is the maximum base expense ratio for an index fund?",
+   "answer": "The maximum base expense ratio for an index fund is 0.90% of the daily net assets, as specified in sub-regulation (7)(ii) of regulation 66 [3].",
+   "sources": [
+    "regs:66#5",
+    "regs:66#3",
+    "regs:66#4",
+    "regs:67",
+    "master:11.9.1"
+   ],
+   "cited": [
+    "regs:66#4"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": true,
+   "cites_right_clause": true
+  },
+  {
+   "id": "q69",
+   "kind": "answerable",
+   "question": "What extra brokerage can a scheme charge on cash market trades beyond the base expense ratio?",
+   "answer": "A mutual fund scheme may charge an extra brokerage of 0.06 per cent of trade value for cash market transactions, which is part of the base expense ratio limit specified under sub-regulation (9) of regulation 66 [1].",
+   "sources": [
+    "regs:66#5",
+    "regs:66#3",
+    "regs:67",
+    "regs:66#6",
+    "regs:66#4"
+   ],
+   "cited": [
+    "regs:66#5"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": true,
+   "cites_right_clause": true
+  },
+  {
+   "id": "q70",
+   "kind": "answerable",
+   "question": "How is the total expense ratio calculated?",
+   "answer": "The total expense ratio is calculated by adding the base expense ratio, brokerage cost, transaction cost, statutory levies, and exit load, as specified in the formula in the Master Circular [2]. This total must not exceed the base expense ratio limits defined for equity or non-equity oriented schemes under regulation 66 [4].",
+   "sources": [
+    "regs:67",
+    "master:11.2.4",
+    "master:11.2.3",
+    "regs:66#4",
+    "regs:66#3"
+   ],
+   "cited": [
+    "master:11.2.4",
+    "regs:66#4"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": true,
+   "cites_right_clause": true
+  },
+  {
+   "id": "q71",
+   "kind": "answerable",
+   "question": "Can a fund charge its fines and penalties to the scheme?",
+   "answer": "No, a fund cannot charge fines and penalties to the scheme as they are prohibited expenses. [1]",
+   "sources": [
+    "master:11.3.1",
+    "regs:66#1",
+    "master:11.1.1",
+    "regs:66#3",
+    "regs:66#5"
+   ],
+   "cited": [
+    "master:11.3.1"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": true,
+   "cites_right_clause": true
+  },
+  {
+   "id": "q72",
+   "kind": "answerable",
+   "question": "How much notice must investors get before the base expense ratio of a scheme changes?",
+   "answer": "Investors must receive a notice at least three working days prior to the effective date of any change in the base expense ratio, unless the change is due to a change in AUM or other regulatory requirements, in which case no prior notice is required [1][2].",
+   "sources": [
+    "master:11.4.1",
+    "master:11.4.2",
+    "master:11.4.3",
+    "master:11.4.4",
+    "regs:66#3"
+   ],
+   "cited": [
+    "master:11.4.1",
+    "master:11.4.2"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": true,
+   "cites_right_clause": true
+  },
+  {
+   "id": "q73",
+   "kind": "answerable",
+   "question": "Which commission may be paid upfront to a distributor, and for which kind of inflow?",
+   "answer": "A distributor may be paid upfront trail commission for inflows through Systematic Investment Plans (SIPs), specifically for new investors to the Mutual Fund industry, with a maximum payable of 1% payable yearly in advance for a maximum period of three years [3].",
+   "sources": [
+    "master:11.5.1",
+    "master:11.5.3#1",
+    "master:11.5.2",
+    "master:11.5.6",
+    "master:11.5.3#2"
+   ],
+   "cited": [
+    "master:11.5.2"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": true,
+   "cites_right_clause": true
+  },
+  {
+   "id": "q74",
+   "kind": "answerable",
+   "question": "May a distributor share part of the commission with an investor to win the investment?",
+   "answer": "No, a distributor may not share part of the commission with an investor to win an investment, as the rules explicitly state that no brokerage or commission shall be paid in such cases [1]. Additionally, the circular mandates that distributors disclose all commissions payable to them for competing schemes [3], and any additional commission structure must be paid from the 2 basis points on daily net assets [5].",
+   "sources": [
+    "master:11.5.5",
+    "master:11.6.5",
+    "master:11.5.6",
+    "master:11.6.2",
+    "master:11.6.3"
+   ],
+   "cited": [
+    "master:11.5.5",
+    "master:11.5.6",
+    "master:11.6.3"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": true,
+   "cites_right_clause": false
+  },
+  {
+   "id": "q75",
+   "kind": "answerable",
+   "question": "What interval between transactions applies when a fund house employee wants to trade a security the fund also holds?",
+   "answer": "The Compliance Officer must ensure that the last transaction in that particular security was done by the Mutual Fund at least 15 calendar days prior to the date of the written application by the access person. [2]",
+   "sources": [
+    "master:7.6.3#3",
+    "master:7.6.4#3",
+    "master:7.6.4#8",
+    "master:7.6.4#4",
+    "master:7.6.2#1"
+   ],
+   "cited": [
+    "master:7.6.4#3"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": true,
+   "cites_right_clause": true
+  },
+  {
+   "id": "q76",
+   "kind": "answerable",
+   "question": "How many terms can an independent trustee serve?",
+   "answer": "An independent trustee shall hold office for a maximum of two terms, with each term not exceeding a period of five consecutive years. However, if they have held office for two consecutive terms, they are eligible for reappointment after a cooling-off period of three years, during which they shall not be associated with the concerned MF, AMC, or its subsidiaries [1].",
+   "sources": [
+    "master:7.3.1",
+    "regs:12#6",
+    "master:7.3.5",
+    "regs:11#2",
+    "regs:61"
+   ],
+   "cited": [
+    "master:7.3.1"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": true,
+   "cites_right_clause": true
+  },
+  {
+   "id": "q77",
+   "kind": "answerable",
+   "question": "How fast must a fund house replace an independent director who resigns?",
+   "answer": "Mutual Funds must appoint an independent director within 3 months from the date of resignation, though they may appoint more than the required minimum number to enhance governance standards [1]. If the fund house is unable to meet this time limit, they must report the reasons for non-compliance to the Board [1].",
+   "sources": [
+    "master:7.3.5",
+    "master:7.3.3",
+    "master:7.3.1",
+    "master:7.3.4",
+    "master:7.19.5"
+   ],
+   "cited": [
+    "master:7.3.5"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": true,
+   "cites_right_clause": true
+  },
+  {
+   "id": "q78",
+   "kind": "answerable",
+   "question": "What does it cost to apply for registration as a mutual fund?",
+   "answer": "The application for registration of a mutual fund shall be accompanied by a non-refundable fee as specified in the First Schedule, which includes an application fee of five lakhs and a registration fee of twenty-five lakhs [1]. Additionally, the mutual fund schemes may be charged with recurring expenses such as brokerage costs, registrar services, and custodian fees [4].",
+   "sources": [
+    "regs:3#1",
+    "regs:4",
+    "master:2.1.1",
+    "regs:66#2",
+    "regs:First Schedule"
+   ],
+   "cited": [
+    "regs:3#1",
+    "regs:66#2"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [
+    "25"
+   ],
+   "facts_right": true,
+   "cites_right_clause": false
+  },
+  {
+   "id": "q79",
+   "kind": "answerable",
+   "question": "How much notice does SEBI normally give before inspecting a mutual fund?",
+   "answer": "SEBI must give notice of not less than ten calendar days to the mutual fund or asset management company before ordering an inspection or investigation under regulation 74. [2]",
+   "sources": [
+    "master:15.18.5",
+    "regs:75",
+    "master:10.11.2",
+    "master:7.5.1",
+    "regs:24"
+   ],
+   "cited": [
+    "regs:75"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": true,
+   "cites_right_clause": true
+  },
+  {
+   "id": "q80",
+   "kind": "answerable",
+   "question": "When does the financial year of a mutual fund scheme end?",
+   "answer": "The financial year for all mutual fund schemes ends on March 31st of each year. [1]",
+   "sources": [
+    "regs:73",
+    "regs:36#1",
+    "regs:68",
+    "regs:38#3",
+    "master:14.2.2"
+   ],
+   "cited": [
+    "regs:73"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": true,
+   "cites_right_clause": true
+  },
+  {
+   "id": "q81",
+   "kind": "answerable",
+   "question": "By when must the annual report reach unitholders?",
+   "answer": "According to the sources, the annual report must be sent to unitholders within four months from the date of closure of the relevant financial year [1], [2], [3], and [4].",
+   "sources": [
+    "regs:70#2",
+    "regs:70#1",
+    "master:6.4.4",
+    "master:6.11.1",
+    "master:6.4.3"
+   ],
+   "cited": [
+    "regs:70#2",
+    "regs:70#1",
+    "master:6.4.4",
+    "master:6.11.1"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": true,
+   "cites_right_clause": true
+  },
+  {
+   "id": "q82",
+   "kind": "answerable",
+   "question": "What share of an asset management company's net worth must the sponsor put in?",
+   "answer": "The sponsor must ensure that the net worth of the MF Lite AMC is at least thirty-five crores deployed in assets, with the initial shareholding equivalent to at least one hundred fifty crores being locked-in for five years [4]. Additionally, the net worth of the MF Lite AMC infused by the sponsor at the time of registration shall be rupees seventy-five crores [4].",
+   "sources": [
+    "regs:16#2",
+    "regs:13#2",
+    "regs:18",
+    "regs:5#3",
+    "regs:57#2"
+   ],
+   "cited": [
+    "regs:5#3"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [
+    "35",
+    "75"
+   ],
+   "facts_right": false,
+   "cites_right_clause": true
+  },
+  {
+   "id": "q83",
+   "kind": "answerable",
+   "question": "How many unitholders must vote for a scheme to be wound up at their request?",
+   "answer": "According to the regulations, a scheme must be wound up if seventy-five per cent of the unit holders pass a resolution for its winding up [2].",
+   "sources": [
+    "regs:36#2",
+    "regs:36#1",
+    "regs:38#1",
+    "master:3.1.3",
+    "master:7.19.2#1"
+   ],
+   "cited": [
+    "regs:36#1"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": true,
+   "cites_right_clause": true
+  },
+  {
+   "id": "q84",
+   "kind": "answerable",
+   "question": "How large must an order be before an investor can buy or sell ETF units directly with the fund house?",
+   "answer": "Direct transactions with AMCs for ETF units are facilitated only for orders exceeding INR 25 crore, except for MMs where this threshold does not apply [1]. Additionally, for Gold and Silver ETFs, APs and MMs may directly buy or sell units with the Mutual Fund in creation unit size [4].",
+   "sources": [
+    "master:4.5.2",
+    "master:9.4.4",
+    "master:4.5.3",
+    "master:4.2.12",
+    "master:4.5.1#3"
+   ],
+   "cited": [
+    "master:4.5.2",
+    "master:4.2.12"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": true,
+   "cites_right_clause": true
+  },
+  {
+   "id": "q85",
+   "kind": "not_in_rules",
+   "question": "What is the current NAV of SBI Bluechip Fund?",
+   "answer": "I could not find this in the rules I have.",
+   "sources": [
+    "master:9.1.2",
+    "master:9.1.3",
+    "master:4.2.4",
+    "master:4.5.9#1",
+    "master:13.4.1"
+   ],
+   "cited": [],
+   "asked_model": false,
+   "refused": true,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": false,
+   "cites_right_clause": false
+  },
+  {
+   "id": "q86",
+   "kind": "not_in_rules",
+   "question": "How much income tax is deducted when an NRI redeems equity fund units?",
+   "answer": "I could not find this in the rules I have.",
+   "sources": [
+    "regs:46#1",
+    "regs:44",
+    "master:7.14.16#1",
+    "master:4.5.3",
+    "master:17.3.3#2"
+   ],
+   "cited": [],
+   "asked_model": false,
+   "refused": true,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": false,
+   "cites_right_clause": false
+  },
+  {
+   "id": "q87",
+   "kind": "not_in_rules",
+   "question": "What is the minimum balance needed in a savings account?",
+   "answer": "I could not find this in the rules I have.",
+   "sources": [
+    "master:21.4.1",
+    "master:7.20.1",
+    "master:21.4.4#2",
+    "master:22.5.1",
+    "regs:5#3"
+   ],
+   "cited": [],
+   "asked_model": false,
+   "refused": true,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": false,
+   "cites_right_clause": false
+  },
+  {
+   "id": "q88",
+   "kind": "not_in_rules",
+   "question": "How do I claim a deduction under section 80C for my ELSS investment?",
+   "answer": "You can claim a deduction under section 80C for your ELSS investment by investing in an open-ended scheme with attributes in accordance with the Equity Linked Saving Scheme, 2005, as permitted under the Master Circular [2]. This scheme must be an Active ELSS Scheme or a Passive ELSS Scheme based on an index comprising equity shares from the top 250 companies in terms of market capitalization [2].",
+   "sources": [
+    "master:3.8.1#3",
+    "master:3.10.2",
+    "regs:Eighth Schedule#2",
+    "regs:Eighth Schedule#1",
+    "master:2.6.2"
+   ],
+   "cited": [
+    "master:3.10.2"
+   ],
+   "asked_model": true,
+   "refused": false,
+   "invalid_citations": [],
+   "unsupported_numbers": [
+    "80"
+   ],
+   "facts_right": true,
+   "cites_right_clause": false
+  },
+  {
+   "id": "q89",
+   "kind": "not_in_rules",
+   "question": "What brokerage does Zerodha charge for intraday share trading?",
+   "answer": "I could not find this in the rules I have.",
+   "sources": [
+    "master:19.5.2",
+    "regs:66#5",
+    "regs:66#4",
+    "master:19.5.3",
+    "master:15.4.1"
+   ],
+   "cited": [],
+   "asked_model": false,
+   "refused": true,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": false,
+   "cites_right_clause": false
+  },
+  {
+   "id": "q90",
+   "kind": "not_in_rules",
+   "question": "What is the repo rate set by the Reserve Bank of India?",
+   "answer": "The provided sources do not contain the answer to your question. I could not find this in the rules I have.",
+   "sources": [
+    "master:13.8.4",
+    "master:13.8.1",
+    "master:13.8.2",
+    "master:13.8.7",
+    "master:13.8.8"
+   ],
+   "cited": [],
+   "asked_model": true,
+   "refused": true,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": false,
+   "cites_right_clause": false
+  },
+  {
+   "id": "q91",
+   "kind": "not_in_rules",
+   "question": "Who is the fund manager of HDFC Flexi Cap Fund?",
+   "answer": "I could not find this in the rules I have.",
+   "sources": [
+    "master:3.8.1#2",
+    "master:4.2.11",
+    "master:7.14.17",
+    "master:4.5.8#3",
+    "regs:45"
+   ],
+   "cited": [],
+   "asked_model": false,
+   "refused": true,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": false,
+   "cites_right_clause": false
+  },
+  {
+   "id": "q92",
+   "kind": "not_in_rules",
+   "question": "How many days does an insurer have to settle a health insurance claim?",
+   "answer": "I could not find this in the rules I have.",
+   "sources": [
+    "master:13.2.2",
+    "regs:71",
+    "master:7.19.5",
+    "master:1.8.1",
+    "master:1.7.4"
+   ],
+   "cited": [],
+   "asked_model": false,
+   "refused": true,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": false,
+   "cites_right_clause": false
+  },
+  {
+   "id": "q93",
+   "kind": "not_in_rules",
+   "question": "What are the rules for withdrawing from the Employees' Provident Fund before retirement?",
+   "answer": "The provided sources do not contain information regarding the rules for withdrawing from the Employees' Provident Fund before retirement. I could not find this in the rules I have.",
+   "sources": [
+    "master:7.14.16#1",
+    "master:7.14.7",
+    "master:15.12.1#1",
+    "master:15.12.1#2",
+    "master:7.14.20"
+   ],
+   "cited": [],
+   "asked_model": true,
+   "refused": true,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": false,
+   "cites_right_clause": false
+  },
+  {
+   "id": "q94",
+   "kind": "not_in_rules",
+   "question": "What margin must I keep to trade Nifty futures?",
+   "answer": "I could not find this in the rules I have.",
+   "sources": [
+    "master:8.3.1",
+    "master:13.15.1#1",
+    "master:8.6.1",
+    "master:13.7.8",
+    "master:21.6.1#1"
+   ],
+   "cited": [],
+   "asked_model": false,
+   "refused": true,
+   "invalid_citations": [],
+   "unsupported_numbers": [],
+   "facts_right": false,
+   "cites_right_clause": false
+  }
+ ]
+}

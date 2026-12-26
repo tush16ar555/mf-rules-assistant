@@ -1,0 +1,6 @@
+faiss-cpu
+llama-cpp-python>=0.3.38
+numpy
+pymupdf
+pytest
+rank-bm25

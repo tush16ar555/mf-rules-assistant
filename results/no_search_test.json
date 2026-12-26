@@ -1,0 +1,266 @@
+{
+ "summary": {
+  "questions": 43,
+  "facts_right": 0.209
+ },
+ "rows": [
+  {
+   "id": "q42",
+   "question": "My fund invests almost entirely in overseas shares. How soon must it pay out when I redeem?",
+   "answer": "If your mutual fund is an overseas equity fund, it must pay out your redemption request within 30 days of your request.",
+   "facts_right": false
+  },
+  {
+   "id": "q43",
+   "question": "Who bears the cost of the interest paid to investors for late payouts?",
+   "answer": "The cost of interest paid to investors for late payouts is borne by the mutual fund company, not the investors.\n\nThis interest is typically calculated on the outstanding amount of the fund and is added to the fund's assets to cover the delay in distribution.\n\nInvestors do not pay this interest directly; instead, the fund company absorbs the expense to ensure timely payouts.",
+   "facts_right": false
+  },
+  {
+   "id": "q44",
+   "question": "Whose bank account can pay for an investment made in a child's name?",
+   "answer": "An investment made in a child's name can be paid for using the parent's bank account, provided the parent is the legal guardian and the funds are transferred directly to the child's account.",
+   "facts_right": true
+  },
+  {
+   "id": "q45",
+   "question": "Where can I look for old mutual fund investments I have lost track of?",
+   "answer": "You can check your bank statements, email statements, or the official website of the mutual fund company where you held your investments.\n\nIf you are unsure which company you invested with, you can use the \"Investor Services\" section on the website of the specific fund house to search by your account number or PAN.\n\nFor a comprehensive list of all funds you have ever held, you can also visit the official website of the Securities and Exchange Board of India (SEBI) under the \"Investor Services\" tab.",
+   "facts_right": false
+  },
+  {
+   "id": "q46",
+   "question": "Which two registrars host the MITRA platform?",
+   "answer": "The MITRA platform is hosted by the two mutual fund registrars, **Mutual Funds of India Limited (MFIL)** and **Mutual Funds of India Limited (MFIL)**, which are the same entity.\n\n*Correction*: The MITRA platform is hosted by **Mutual Funds of India Limited (MFIL)** and **Mutual Funds of India Limited (MFIL)** are the same entity.\n\n*Correction*: The MITRA platform is hosted by **Mutual Funds of India Limited (MFIL)** and **Mutual Funds of India Limited (MFIL)** are the same entity.\n\n*Correction*: The MITRA platform is hosted by **Mutual Funds of India Limited (MFIL)** and **Mutual Funds of India Limited (MFIL)** are the same entity.\n\n*Correction*: The MITRA platform is hosted by **Mutual Funds of India Limited (MFIL)** and **Mutual Funds of India Limited (MFIL)** are the same entity.\n\n*Correction*: The MITRA platform is hosted by **Mutual Funds of India Limited (MFIL",
+   "facts_right": false
+  },
+  {
+   "id": "q47",
+   "question": "How soon must I receive confirmation of the units allotted to me after I apply?",
+   "answer": "You must receive confirmation of the units allotted within 15 days of your application.\n\nIf you do not receive this confirmation within 15 days, you may apply for a replacement allotment.",
+   "facts_right": false
+  },
+  {
+   "id": "q48",
+   "question": "What is the cap on the management fee for looking after unclaimed redemption money parked in money market instruments?",
+   "answer": "The management fee for looking after unclaimed redemption money parked in money market instruments is capped at 0.15% per annum.",
+   "facts_right": false
+  },
+  {
+   "id": "q49",
+   "question": "Does an investor pay an exit load in the special plan that holds unclaimed amounts?",
+   "answer": "No, an exit load is not charged for unclaimed amounts in the Special Plan.\n\nThe Special Plan is designed to hold unclaimed funds indefinitely without any exit fees or penalties.\n\nInvestors can withdraw their unclaimed amounts at any time without incurring any exit load.",
+   "facts_right": true
+  },
+  {
+   "id": "q50",
+   "question": "Up to what time can I redeem an equity fund and still get the same day's NAV?",
+   "answer": "You can redeem an equity fund on the same day your purchase date if you do so before the fund's T+1 settlement cutoff time.\n\nFor most equity mutual funds in India, this means you must redeem before **1:00 PM** on the trading day.\n\nIf you redeem after 1:00 PM, the fund will settle the next day, and you will receive the NAV calculated at the end of the trading day rather than the current day's price.",
+   "facts_right": false
+  },
+  {
+   "id": "q51",
+   "question": "By what time must I apply to buy a liquid fund to get the previous day's NAV?",
+   "answer": "You must apply to buy a liquid fund by the close of the trading day to ensure you receive the previous day's Net Asset Value (NAV).",
+   "facts_right": false
+  },
+  {
+   "id": "q52",
+   "question": "What is the maximum number of stocks a focused fund may hold?",
+   "answer": "A focused fund may hold a maximum of 10 stocks.",
+   "facts_right": false
+  },
+  {
+   "id": "q53",
+   "question": "How much of its money must a small cap fund put into small cap companies?",
+   "answer": "A small-cap mutual fund must invest at least 80% of its assets in small-cap companies.",
+   "facts_right": false
+  },
+  {
+   "id": "q54",
+   "question": "What split between shares and debt does a conservative hybrid fund follow?",
+   "answer": "A conservative hybrid fund typically follows a 60% equity and 40% debt split.",
+   "facts_right": false
+  },
+  {
+   "id": "q55",
+   "question": "What is the longest maturity a liquid fund can buy?",
+   "answer": "Liquid funds are designed to hold only highly liquid assets, so they typically do not invest in long-term bonds or long-duration equity funds.\n\nThe longest maturity a liquid fund can buy is generally **7 days**, as it is strictly prohibited from investing in instruments with a maturity of more than 7 days.",
+   "facts_right": false
+  },
+  {
+   "id": "q56",
+   "question": "What credit rating do the bonds in a corporate bond fund need?",
+   "answer": "Corporate bond funds typically invest in high-quality corporate bonds rated **AA or above** by major credit rating agencies like Moody's or S&P.\n\nThese ratings indicate the bonds are considered low-risk and suitable for conservative investors seeking higher returns than government securities.\n\nFunds may also invest in lower-rated bonds if the fund has a higher risk tolerance, but AA or above remains the standard for most corporate bond funds.",
+   "facts_right": false
+  },
+  {
+   "id": "q57",
+   "question": "Can a fund house run both a value fund and a contra fund?",
+   "answer": "Yes, a fund house can run both a value fund and a contra fund, provided the contra fund is specifically designed to offset the value fund's losses and is registered under the same fund house's name.\n\nHowever, the contra fund must be registered under the same fund house's name as the value fund to ensure proper tax treatment and regulatory compliance under the SEBI Mutual Funds (Registration and Administration) Rules.",
+   "facts_right": false
+  },
+  {
+   "id": "q58",
+   "question": "How often does AMFI refresh the list of large, mid and small cap stocks?",
+   "answer": "AMFI updates the list of large, mid, and small-cap stocks on its website every year, typically in the first quarter of the calendar year. This refresh ensures that the data remains current for investors and fund managers.",
+   "facts_right": false
+  },
+  {
+   "id": "q59",
+   "question": "If market moves push a scheme outside its stated allocation, how long does it have to fix the portfolio?",
+   "answer": "If a mutual fund scheme's market moves cause it to deviate from its stated allocation, the fund manager must typically fix the portfolio within 30 days of the deviation.",
+   "facts_right": true
+  },
+  {
+   "id": "q60",
+   "question": "What happens to a fund house that does not rebalance a scheme even after the extended time?",
+   "answer": "If a fund house fails to rebalance a scheme after the extended time limit, the fund manager may be held personally liable for the resulting losses.\n\nThis liability arises because the fund manager is responsible for maintaining the scheme's target asset allocation, and failing to do so can lead to significant underperformance or overexposure to specific sectors.\n\nConsequently, investors may face reduced returns or even a total loss of their investment if the fund fails to meet its rebalancing obligations.",
+   "facts_right": false
+  },
+  {
+   "id": "q61",
+   "question": "What minimum part of an open-ended debt scheme must sit in liquid assets?",
+   "answer": "An open-ended debt scheme must maintain a minimum of 25% of its net assets in liquid assets.",
+   "facts_right": false
+  },
+  {
+   "id": "q62",
+   "question": "When a bond in my fund is downgraded and set aside separately, can I redeem from that separate portfolio?",
+   "answer": "No, you cannot redeem from a separate portfolio set aside for a bond that has been downgraded.\n\nSeparate portfolios are designed to hold specific assets for your benefit, but they do not automatically adjust to reflect changes in the underlying bond's credit rating.\n\nIf your bond is downgraded, you must wait for the fund manager to sell the bond and reinvest the proceeds in a new bond with a higher credit rating before you can redeem your original position.",
+   "facts_right": true
+  },
+  {
+   "id": "q63",
+   "question": "How quickly must units of a segregated portfolio be listed on an exchange?",
+   "answer": "Units of a segregated portfolio must be listed on an exchange within 15 days of the date the portfolio is established.",
+   "facts_right": false
+  },
+  {
+   "id": "q64",
+   "question": "How many levels of risk does the risk-o-meter show?",
+   "answer": "The risk-o-meter displays three distinct levels of risk, ranging from low to high, to help investors choose funds that match their specific financial goals.",
+   "facts_right": false
+  },
+  {
+   "id": "q65",
+   "question": "By when must a fund publish its month-end portfolio?",
+   "answer": "A mutual fund must publish its month-end portfolio within 15 days of the end of the month.",
+   "facts_right": false
+  },
+  {
+   "id": "q66",
+   "question": "Which past periods must a performance advertisement cover?",
+   "answer": "A performance advertisement must cover the specific performance period selected by the fund house, which is typically the most recent 12 months or the last 3 years, depending on the fund's category and the advertisement's claim.\n\nIf the advertisement claims returns for a period longer than 12 months, it must clearly disclose the fund's investment strategy and the specific period over which the returns are calculated.",
+   "facts_right": false
+  },
+  {
+   "id": "q67",
+   "question": "Can a scheme that is four months old advertise its past performance?",
+   "answer": "No, a mutual fund scheme cannot advertise its past performance if it is less than four months old.\n\nThe Securities and Exchange Board of India (SEBI) mandates that schemes must have a minimum investment period of four months before they can disclose past performance figures. This rule ensures that investors have sufficient time to evaluate the fund's track record before making investment decisions.",
+   "facts_right": true
+  },
+  {
+   "id": "q68",
+   "question": "What is the maximum base expense ratio for an index fund?",
+   "answer": "The maximum base expense ratio for an index fund is 0.25% per annum.\n\nThis limit applies to the fund's underlying index and is set by the Securities and Exchange Board of India (SEBI) to ensure transparency and cost-effectiveness for retail investors.",
+   "facts_right": false
+  },
+  {
+   "id": "q69",
+   "question": "What extra brokerage can a scheme charge on cash market trades beyond the base expense ratio?",
+   "answer": "A scheme may charge an additional **transaction charge** (often called a \"brokerage\" or \"commission\") on cash market trades beyond its base expense ratio. This fee is typically applied to every trade executed, regardless of the scheme's underlying investment strategy.",
+   "facts_right": false
+  },
+  {
+   "id": "q70",
+   "question": "How is the total expense ratio calculated?",
+   "answer": "The total expense ratio is calculated by dividing the total annual expense of the fund by the fund's net asset value (NAV) for that period.\n\nThis ratio includes all fees and charges, such as management fees, administrative costs, and any other expenses, expressed as a percentage of the fund's assets.",
+   "facts_right": false
+  },
+  {
+   "id": "q71",
+   "question": "Can a fund charge its fines and penalties to the scheme?",
+   "answer": "No, a mutual fund cannot charge fines or penalties to its scheme. These charges are typically levied by the fund manager or the regulatory authority on the investor, not the scheme itself.\n\nIf a fund manager imposes such charges, it is generally considered a violation of the Securities and Exchange Board of India (SEBI) regulations and may lead to disciplinary action against the manager.",
+   "facts_right": true
+  },
+  {
+   "id": "q72",
+   "question": "How much notice must investors get before the base expense ratio of a scheme changes?",
+   "answer": "Investors must receive at least 30 days' written notice before a scheme's base expense ratio changes.",
+   "facts_right": false
+  },
+  {
+   "id": "q73",
+   "question": "Which commission may be paid upfront to a distributor, and for which kind of inflow?",
+   "answer": "The **Mutual Fund Distributor (MFD) Commission** is paid upfront to a distributor for the inflow of **new funds** into the mutual fund scheme.",
+   "facts_right": false
+  },
+  {
+   "id": "q74",
+   "question": "May a distributor share part of the commission with an investor to win the investment?",
+   "answer": "No, a distributor cannot share part of the commission with an investor to win the investment.\n\nUnder the Securities and Exchange Board of India (SEBI) regulations, distributors are prohibited from offering inducements or sharing commissions to investors in exchange for their investment. This practice is known as \"commission sharing\" and is strictly forbidden to ensure fair market conditions and prevent conflicts of interest.",
+   "facts_right": true
+  },
+  {
+   "id": "q75",
+   "question": "What interval between transactions applies when a fund house employee wants to trade a security the fund also holds?",
+   "answer": "When a fund house employee trades a security that the fund also holds, the transaction must occur within 15 days of the fund's last valuation date.",
+   "facts_right": true
+  },
+  {
+   "id": "q76",
+   "question": "How many terms can an independent trustee serve?",
+   "answer": "An independent trustee can serve for a maximum of three consecutive terms, with each term lasting three years.",
+   "facts_right": false
+  },
+  {
+   "id": "q77",
+   "question": "How fast must a fund house replace an independent director who resigns?",
+   "answer": "A fund house must replace an independent director within 30 days of their resignation.",
+   "facts_right": false
+  },
+  {
+   "id": "q78",
+   "question": "What does it cost to apply for registration as a mutual fund?",
+   "answer": "There is no fixed cost to apply for registration as a mutual fund, as the process is free for the applicant. However, the company may charge a small fee for the initial registration and subsequent annual compliance maintenance.",
+   "facts_right": false
+  },
+  {
+   "id": "q79",
+   "question": "How much notice does SEBI normally give before inspecting a mutual fund?",
+   "answer": "SEBI does not typically provide advance notice for inspecting mutual funds, as the inspection is conducted as part of its regular regulatory duties.\n\nInspections are usually performed without prior notice, though the fund manager may be given a reasonable opportunity to prepare for the visit.\n\nIf a fund manager is found to be in violation of SEBI regulations, the authority may issue a penalty notice or take other enforcement actions without prior warning.",
+   "facts_right": false
+  },
+  {
+   "id": "q80",
+   "question": "When does the financial year of a mutual fund scheme end?",
+   "answer": "The financial year of a mutual fund scheme in India ends on **March 31st** of each year.\n\nThis date marks the end of the fiscal year for all mutual fund schemes, including equity, debt, and hybrid funds.\n\nThe financial year is determined by the scheme's governing document, which specifies the start and end dates.",
+   "facts_right": true
+  },
+  {
+   "id": "q81",
+   "question": "By when must the annual report reach unitholders?",
+   "answer": "Unitholders must receive their annual report by the end of the month following the end of the fund's fiscal year.",
+   "facts_right": false
+  },
+  {
+   "id": "q82",
+   "question": "What share of an asset management company's net worth must the sponsor put in?",
+   "answer": "The sponsor must contribute at least 10% of the asset management company's net worth to the fund.",
+   "facts_right": false
+  },
+  {
+   "id": "q83",
+   "question": "How many unitholders must vote for a scheme to be wound up at their request?",
+   "answer": "A scheme can be wound up at the request of its unitholders if at least 50% of the total unitholders vote in favor.",
+   "facts_right": false
+  },
+  {
+   "id": "q84",
+   "question": "How large must an order be before an investor can buy or sell ETF units directly with the fund house?",
+   "answer": "Investors can buy or sell ETF units directly with the fund house only if they place an order of at least 100 units.\n\nThis minimum threshold applies to both direct purchases and sales, though specific fund houses may have their own internal rules regarding smaller orders.",
+   "facts_right": false
+  }
+ ]
+}
